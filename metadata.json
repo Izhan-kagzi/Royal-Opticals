@@ -1,0 +1,6 @@
+{
+  "name": "Royal Optical",
+  "description": "Luxury eyewear e-commerce platform with AI Virtual Try-On, Face Shape Analysis, AI Eyewear Stylist, prescription management, checkout, and admin dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

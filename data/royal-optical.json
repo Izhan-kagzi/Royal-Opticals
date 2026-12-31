@@ -1,0 +1,1543 @@
+{
+  "users": [
+    {
+      "id": "adm-mybej1rw-pjacpv",
+      "name": "Royal Optical Admin",
+      "email": "admin@royaloptical.com",
+      "passwordHash": "$2b$10$Mk35HNFnOWGzgnnzOMq9zOffUi/m6DZnc1Dr9KaB71N4HN5eQZNhe",
+      "role": "admin",
+      "emailVerified": true,
+      "addresses": [],
+      "loyaltyPoints": 0,
+      "referralCode": "RO-ADM-001",
+      "savedTryOns": [],
+      "recentlyViewed": [],
+      "wishlist": [],
+      "active": true,
+      "createdAt": "2026-12-31T10:09:00.721Z",
+      "updatedAt": "2026-12-31T10:09:00.721Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "ro-101",
+      "slug": "kensington-matte-obsidian",
+      "name": "Kensington Matte Obsidian",
+      "brand": "Royal Atelier",
+      "category": "eyeglasses",
+      "subCategory": "Rectangle",
+      "gender": "Men",
+      "description": "Architectural rectangular frame hand-finished from cured Italian Mazzucchelli cellulose acetate with bespoke champagne-gold riveted barrel hinges.",
+      "price": 3490,
+      "originalPrice": 4990,
+      "discountPercent": 30,
+      "rating": 4.9,
+      "reviewCount": 184,
+      "soldCount": 642,
+      "stock": 34,
+      "sku": "RO-AT-101",
+      "frameShape": "Rectangle",
+      "frameMaterial": "Italian Acetate",
+      "rimType": "Full Rim",
+      "size": "Medium",
+      "frameWidthMm": 140,
+      "lensWidthMm": 52,
+      "bridgeWidthMm": 18,
+      "templeLengthMm": 145,
+      "weightGrams": 19,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Heart"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Bifocal",
+        "Progressive",
+        "Blue Light Protection",
+        "Photochromic"
+      ],
+      "colors": [
+        {
+          "name": "Matte Obsidian",
+          "hex": "#1C1C1E",
+          "stock": 18
+        },
+        {
+          "name": "Warm Havana",
+          "hex": "#6B4226",
+          "stock": 10
+        },
+        {
+          "name": "Slate Graphite",
+          "hex": "#4B5563",
+          "stock": 6
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_acetate_black_1798710653625.jpg",
+        "/src/assets/images/hero_royal_eyeglasses_1798710653439.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_acetate_black_1798710653625.jpg",
+      "collections": [
+        "Best Sellers",
+        "Premium Collection",
+        "Office Wear"
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 24,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-102",
+      "slug": "kyoto-champagne-titanium-round",
+      "name": "Kyoto Champagne Round",
+      "brand": "Kuroda Tokyo",
+      "category": "eyeglasses",
+      "subCategory": "Round",
+      "gender": "Unisex",
+      "description": "Featherweight 11-gram beta-titanium round frame milled in Sabae craftsmanship tradition with hypoallergenic silicone nose pads and flexible temples.",
+      "price": 5890,
+      "originalPrice": 7900,
+      "discountPercent": 25,
+      "rating": 4.8,
+      "reviewCount": 132,
+      "soldCount": 410,
+      "stock": 22,
+      "sku": "RO-KT-102",
+      "frameShape": "Round",
+      "frameMaterial": "Japanese Titanium",
+      "rimType": "Full Rim",
+      "size": "Medium",
+      "frameWidthMm": 136,
+      "lensWidthMm": 49,
+      "bridgeWidthMm": 20,
+      "templeLengthMm": 142,
+      "weightGrams": 11,
+      "suitableFaceShapes": [
+        "Square",
+        "Diamond",
+        "Oblong",
+        "Heart"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Progressive",
+        "Blue Light Protection",
+        "Photochromic"
+      ],
+      "colors": [
+        {
+          "name": "Champagne Gold",
+          "hex": "#C8A97E",
+          "stock": 12
+        },
+        {
+          "name": "Brushed Silver",
+          "hex": "#9CA3AF",
+          "stock": 6
+        },
+        {
+          "name": "Matte Gunmetal",
+          "hex": "#374151",
+          "stock": 4
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_titanium_round_1798710654693.jpg",
+        "/src/assets/images/hero_royal_eyeglasses_1798710653439.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_titanium_round_1798710654693.jpg",
+      "collections": [
+        "Designer Eyewear",
+        "Premium Collection",
+        "Trending Now"
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 36,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-103",
+      "slug": "verona-amber-cateye-sun",
+      "name": "Verona Amber Cat-Eye",
+      "brand": "Vespera Milano",
+      "category": "sunglasses",
+      "subCategory": "Cat Eye",
+      "gender": "Women",
+      "description": "Sculpted upswept cat-eye silhouette crafted from translucent amber tortoiseshell acetate paired with category-3 polarized smoked gradient UV400 lenses.",
+      "price": 4290,
+      "originalPrice": 5990,
+      "discountPercent": 28,
+      "rating": 4.9,
+      "reviewCount": 96,
+      "soldCount": 389,
+      "stock": 27,
+      "sku": "RO-VM-103",
+      "frameShape": "Cat Eye",
+      "frameMaterial": "Italian Acetate",
+      "rimType": "Full Rim",
+      "size": "Medium",
+      "frameWidthMm": 139,
+      "lensWidthMm": 53,
+      "bridgeWidthMm": 17,
+      "templeLengthMm": 142,
+      "weightGrams": 24,
+      "suitableFaceShapes": [
+        "Round",
+        "Square",
+        "Diamond",
+        "Oval"
+      ],
+      "lensCompatibility": [
+        "Polarized",
+        "UV Protection",
+        "Single Vision Sun"
+      ],
+      "colors": [
+        {
+          "name": "Amber Tortoise",
+          "hex": "#8B4F23",
+          "lensTint": "#3B3B40",
+          "stock": 15
+        },
+        {
+          "name": "Noir Onyx",
+          "hex": "#18181B",
+          "lensTint": "#262629",
+          "stock": 8
+        },
+        {
+          "name": "Espresso Fade",
+          "hex": "#4A3122",
+          "lensTint": "#594233",
+          "stock": 4
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_cateye_tortoise_1798710654042.jpg",
+        "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_cateye_tortoise_1798710654042.jpg",
+      "collections": [
+        "Trending Now",
+        "Designer Eyewear",
+        "New Arrivals"
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 24,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-104",
+      "slug": "clarity-smoke-blue-light",
+      "name": "Clarity Smoke Shield",
+      "brand": "Aether Titanium",
+      "category": "computer-glasses",
+      "subCategory": "Blue Light Protection",
+      "gender": "Unisex",
+      "description": "Ultra-clean crystal-smoke square frame engineered with zero-power digital blue-light defense lenses that reduce eye strain during extended studio hours.",
+      "price": 1790,
+      "originalPrice": 2990,
+      "discountPercent": 40,
+      "rating": 4.7,
+      "reviewCount": 248,
+      "soldCount": 890,
+      "stock": 64,
+      "sku": "RO-AE-104",
+      "frameShape": "Square",
+      "frameMaterial": "TR-90 Bio-Flex",
+      "rimType": "Full Rim",
+      "size": "Medium",
+      "frameWidthMm": 138,
+      "lensWidthMm": 51,
+      "bridgeWidthMm": 18,
+      "templeLengthMm": 144,
+      "weightGrams": 14,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Heart"
+      ],
+      "lensCompatibility": [
+        "Zero Power",
+        "Blue Light Protection",
+        "Anti-Glare",
+        "Single Vision"
+      ],
+      "colors": [
+        {
+          "name": "Crystal Smoke",
+          "hex": "#94A3B8",
+          "stock": 34
+        },
+        {
+          "name": "Clear Glacier",
+          "hex": "#CBD5E1",
+          "stock": 20
+        },
+        {
+          "name": "Matte Ink",
+          "hex": "#1E293B",
+          "stock": 10
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_computer_clear_1798710654126.jpg",
+        "/src/assets/images/product_acetate_black_1798710653625.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_clear_1798710654126.jpg",
+      "collections": [
+        "Best Sellers",
+        "Budget Collection",
+        "Office Wear"
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 18,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-105",
+      "slug": "solaris-titanium-aviator-sun",
+      "name": "Solaris Matte Aviator",
+      "brand": "Solis Optics",
+      "category": "sunglasses",
+      "subCategory": "Aviator",
+      "gender": "Men",
+      "description": "Double-bridge aviator constructed from aerospace titanium with high-contrast polarized graphite lenses for glare-free highway and coastal clarity.",
+      "price": 4990,
+      "originalPrice": 6990,
+      "discountPercent": 29,
+      "rating": 4.8,
+      "reviewCount": 161,
+      "soldCount": 512,
+      "stock": 19,
+      "sku": "RO-SO-105",
+      "frameShape": "Aviator",
+      "frameMaterial": "Titanium",
+      "rimType": "Full Rim",
+      "size": "Large",
+      "frameWidthMm": 144,
+      "lensWidthMm": 58,
+      "bridgeWidthMm": 16,
+      "templeLengthMm": 145,
+      "weightGrams": 17,
+      "suitableFaceShapes": [
+        "Oval",
+        "Square",
+        "Heart",
+        "Diamond"
+      ],
+      "lensCompatibility": [
+        "Polarized",
+        "UV Protection",
+        "Single Vision Sun"
+      ],
+      "colors": [
+        {
+          "name": "Matte Black",
+          "hex": "#111827",
+          "lensTint": "#1F2937",
+          "stock": 11
+        },
+        {
+          "name": "Brushed Gold",
+          "hex": "#B89558",
+          "lensTint": "#2E4036",
+          "stock": 8
+        }
+      ],
+      "images": [
+        "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg",
+        "/src/assets/images/product_titanium_round_1798710654693.jpg"
+      ],
+      "primaryImage": "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg",
+      "collections": [
+        "Best Sellers",
+        "Trending Now",
+        "Premium Collection"
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 24,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-106",
+      "slug": "mayfair-classic-noir",
+      "name": "Mayfair Classic Noir",
+      "brand": "Royal Atelier",
+      "category": "eyeglasses",
+      "subCategory": "Square",
+      "gender": "Unisex",
+      "description": "Crisp urban square silhouette balanced with a keyhole nose bridge and slim gold-core temples. Built for effortless everyday distinction.",
+      "price": 1890,
+      "originalPrice": 2800,
+      "discountPercent": 33,
+      "rating": 4.6,
+      "reviewCount": 119,
+      "soldCount": 425,
+      "stock": 41,
+      "sku": "RO-AT-106",
+      "frameShape": "Square",
+      "frameMaterial": "Acetate",
+      "rimType": "Full Rim",
+      "size": "Medium",
+      "frameWidthMm": 139,
+      "lensWidthMm": 51,
+      "bridgeWidthMm": 19,
+      "templeLengthMm": 145,
+      "weightGrams": 20,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Bifocal",
+        "Progressive",
+        "Blue Light Protection"
+      ],
+      "colors": [
+        {
+          "name": "Pitch Black",
+          "hex": "#141414",
+          "stock": 26
+        },
+        {
+          "name": "Deep Navy",
+          "hex": "#1E293B",
+          "stock": 15
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_acetate_black_1798710653625.jpg",
+        "/src/assets/images/product_computer_clear_1798710654126.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_acetate_black_1798710653625.jpg",
+      "collections": [
+        "Budget Collection",
+        "Best Sellers"
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 18,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-107",
+      "slug": "osaka-wire-halfrim",
+      "name": "Osaka Precision Half-Rim",
+      "brand": "Kuroda Tokyo",
+      "category": "eyeglasses",
+      "subCategory": "Half Rim",
+      "gender": "Men",
+      "description": "Minimalist browline half-rim crafted from brushed stainless steel with concealed micro-springs for zero temple pressure.",
+      "price": 3990,
+      "originalPrice": 5490,
+      "discountPercent": 27,
+      "rating": 4.7,
+      "reviewCount": 74,
+      "soldCount": 230,
+      "stock": 16,
+      "sku": "RO-KT-107",
+      "frameShape": "Half Rim",
+      "frameMaterial": "Stainless Steel",
+      "rimType": "Half Rim",
+      "size": "Large",
+      "frameWidthMm": 142,
+      "lensWidthMm": 54,
+      "bridgeWidthMm": 17,
+      "templeLengthMm": 145,
+      "weightGrams": 13,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Diamond"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Bifocal",
+        "Progressive",
+        "Anti-Glare"
+      ],
+      "colors": [
+        {
+          "name": "Graphite Black",
+          "hex": "#27272A",
+          "stock": 10
+        },
+        {
+          "name": "Warm Bronze",
+          "hex": "#8C6D46",
+          "stock": 6
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_titanium_round_1798710654693.jpg",
+        "/src/assets/images/product_acetate_black_1798710653625.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_titanium_round_1798710654693.jpg",
+      "collections": [
+        "Office Wear",
+        "Premium Collection"
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "tryOnSupported": true,
+      "warrantyMonths": 24,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-108",
+      "slug": "lumina-zero-rimless",
+      "name": "Lumina Air Rimless",
+      "brand": "Aether Titanium",
+      "category": "eyeglasses",
+      "subCategory": "Rimless",
+      "gender": "Unisex",
+      "description": "Virtually invisible rimless optical frame weighing just 9 grams. Hand-drilled mountings create pure uninterrupted peripheral clarity.",
+      "price": 6490,
+      "originalPrice": 8900,
+      "discountPercent": 27,
+      "rating": 4.9,
+      "reviewCount": 68,
+      "soldCount": 194,
+      "stock": 14,
+      "sku": "RO-AE-108",
+      "frameShape": "Rimless",
+      "frameMaterial": "Japanese Titanium",
+      "rimType": "Rimless",
+      "size": "Medium",
+      "frameWidthMm": 138,
+      "lensWidthMm": 52,
+      "bridgeWidthMm": 18,
+      "templeLengthMm": 144,
+      "weightGrams": 9,
+      "suitableFaceShapes": [
+        "Oval",
+        "Square",
+        "Heart",
+        "Diamond",
+        "Round",
+        "Oblong"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Progressive",
+        "Blue Light Protection"
+      ],
+      "colors": [
+        {
+          "name": "Rose Titanium",
+          "hex": "#C29B87",
+          "stock": 7
+        },
+        {
+          "name": "Satin Gold",
+          "hex": "#C8A97E",
+          "stock": 7
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_titanium_round_1798710654693.jpg",
+        "/src/assets/images/product_computer_clear_1798710654126.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_titanium_round_1798710654693.jpg",
+      "collections": [
+        "Premium Collection",
+        "Designer Eyewear"
+      ],
+      "featured": false,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "tryOnSupported": true,
+      "warrantyMonths": 36,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-109",
+      "slug": "riviera-wayfarer-polarized",
+      "name": "Riviera Coastal Wayfarer",
+      "brand": "Solis Optics",
+      "category": "sunglasses",
+      "subCategory": "Wayfarer",
+      "gender": "Unisex",
+      "description": "Timeless tapered wayfarer sunglasses engineered with triple-layer polarized optics and salt-water resistant anti-scratch shields.",
+      "price": 2790,
+      "originalPrice": 4190,
+      "discountPercent": 33,
+      "rating": 4.8,
+      "reviewCount": 205,
+      "soldCount": 710,
+      "stock": 38,
+      "sku": "RO-SO-109",
+      "frameShape": "Wayfarer",
+      "frameMaterial": "Acetate",
+      "rimType": "Full Rim",
+      "size": "Medium",
+      "frameWidthMm": 141,
+      "lensWidthMm": 54,
+      "bridgeWidthMm": 18,
+      "templeLengthMm": 145,
+      "weightGrams": 25,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Heart"
+      ],
+      "lensCompatibility": [
+        "Polarized",
+        "UV Protection",
+        "Single Vision Sun"
+      ],
+      "colors": [
+        {
+          "name": "Tortoise Shell",
+          "hex": "#7A4724",
+          "lensTint": "#36322D",
+          "stock": 22
+        },
+        {
+          "name": "Jet Obsidian",
+          "hex": "#141416",
+          "lensTint": "#1F2024",
+          "stock": 16
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_cateye_tortoise_1798710654042.jpg",
+        "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_cateye_tortoise_1798710654042.jpg",
+      "collections": [
+        "Best Sellers",
+        "Trending Now"
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 24,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-110",
+      "slug": "prism-pro-developer-bluecut",
+      "name": "Studio Pro Zero-Glare",
+      "brand": "Aether Titanium",
+      "category": "computer-glasses",
+      "subCategory": "Anti-Glare",
+      "gender": "Men",
+      "description": "Engineered specifically for designers, analysts, and programmers logging 10+ screen hours daily. Blocks 98% of harsh blue-violet glare.",
+      "price": 1990,
+      "originalPrice": 3290,
+      "discountPercent": 40,
+      "rating": 4.8,
+      "reviewCount": 156,
+      "soldCount": 540,
+      "stock": 48,
+      "sku": "RO-AE-110",
+      "frameShape": "Rectangle",
+      "frameMaterial": "TR-90 Bio-Flex",
+      "rimType": "Full Rim",
+      "size": "Large",
+      "frameWidthMm": 143,
+      "lensWidthMm": 54,
+      "bridgeWidthMm": 17,
+      "templeLengthMm": 146,
+      "weightGrams": 15,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval"
+      ],
+      "lensCompatibility": [
+        "Zero Power",
+        "Blue Light Protection",
+        "Anti-Glare",
+        "Single Vision"
+      ],
+      "colors": [
+        {
+          "name": "Matte Black",
+          "hex": "#1C1C1E",
+          "stock": 28
+        },
+        {
+          "name": "Translucent Grey",
+          "hex": "#94A3B8",
+          "stock": 20
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_computer_clear_1798710654126.jpg",
+        "/src/assets/images/product_acetate_black_1798710653625.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_clear_1798710654126.jpg",
+      "collections": [
+        "Best Sellers",
+        "Budget Collection",
+        "Office Wear"
+      ],
+      "featured": false,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "tryOnSupported": true,
+      "warrantyMonths": 18,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-111",
+      "slug": "sienna-sculpted-cateye-optical",
+      "name": "Sienna Atelier Cat-Eye",
+      "brand": "Vespera Milano",
+      "category": "eyeglasses",
+      "subCategory": "Cat Eye",
+      "gender": "Women",
+      "description": "Graceful optical cat-eye with subtle sculpted brow lifts, illuminating cheekbones while balancing angular jawlines.",
+      "price": 3690,
+      "originalPrice": 5200,
+      "discountPercent": 29,
+      "rating": 4.9,
+      "reviewCount": 89,
+      "soldCount": 290,
+      "stock": 21,
+      "sku": "RO-VM-111",
+      "frameShape": "Cat Eye",
+      "frameMaterial": "Italian Acetate",
+      "rimType": "Full Rim",
+      "size": "Small",
+      "frameWidthMm": 134,
+      "lensWidthMm": 50,
+      "bridgeWidthMm": 17,
+      "templeLengthMm": 140,
+      "weightGrams": 18,
+      "suitableFaceShapes": [
+        "Round",
+        "Square",
+        "Heart",
+        "Diamond"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Progressive",
+        "Blue Light Protection",
+        "Photochromic"
+      ],
+      "colors": [
+        {
+          "name": "Warm Tortoise",
+          "hex": "#8B4F23",
+          "stock": 12
+        },
+        {
+          "name": "Obsidian Gloss",
+          "hex": "#18181B",
+          "stock": 9
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_cateye_tortoise_1798710654042.jpg",
+        "/src/assets/images/hero_royal_eyeglasses_1798710653439.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_cateye_tortoise_1798710654042.jpg",
+      "collections": [
+        "New Arrivals",
+        "Designer Eyewear",
+        "Women"
+      ],
+      "featured": false,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "tryOnSupported": true,
+      "warrantyMonths": 24,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-112",
+      "slug": "velox-sport-polarized",
+      "name": "Velox Carbon Sport",
+      "brand": "Solis Optics",
+      "category": "sunglasses",
+      "subCategory": "Sports Sunglasses",
+      "gender": "Men",
+      "description": "Wraparound grip-temple performance sunglasses built in featherweight nylon polymer with shatterproof polarized polycarbonate optics.",
+      "price": 3290,
+      "originalPrice": 4800,
+      "discountPercent": 31,
+      "rating": 4.7,
+      "reviewCount": 64,
+      "soldCount": 212,
+      "stock": 25,
+      "sku": "RO-SO-112",
+      "frameShape": "Rectangle",
+      "frameMaterial": "TR-90 Bio-Flex",
+      "rimType": "Full Rim",
+      "size": "Wide",
+      "frameWidthMm": 146,
+      "lensWidthMm": 61,
+      "bridgeWidthMm": 16,
+      "templeLengthMm": 138,
+      "weightGrams": 18,
+      "suitableFaceShapes": [
+        "Oval",
+        "Round",
+        "Square"
+      ],
+      "lensCompatibility": [
+        "Polarized",
+        "UV Protection"
+      ],
+      "colors": [
+        {
+          "name": "Carbon Matte",
+          "hex": "#1F2937",
+          "lensTint": "#111827",
+          "stock": 17
+        },
+        {
+          "name": "Steel Slate",
+          "hex": "#475569",
+          "lensTint": "#334155",
+          "stock": 8
+        }
+      ],
+      "images": [
+        "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg",
+        "/src/assets/images/product_acetate_black_1798710653625.jpg"
+      ],
+      "primaryImage": "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg",
+      "collections": [
+        "Trending Now",
+        "Sport"
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "tryOnSupported": true,
+      "warrantyMonths": 18,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-113",
+      "slug": "aquaclear-daily-hydrogel-30",
+      "name": "AquaClear Daily Lenses (30 Pack)",
+      "brand": "ClearSight Bio",
+      "category": "contact-lenses",
+      "subCategory": "Daily Wear",
+      "gender": "Unisex",
+      "description": "Ultra-breathable silicone hydrogel daily disposables delivering 16 hours of hydrated comfort and Class-2 UV blocking.",
+      "price": 1650,
+      "originalPrice": 2200,
+      "discountPercent": 25,
+      "rating": 4.8,
+      "reviewCount": 312,
+      "soldCount": 1120,
+      "stock": 150,
+      "sku": "RO-CS-113",
+      "frameShape": "N/A",
+      "frameMaterial": "Silicone Hydrogel",
+      "rimType": "Contact Lens",
+      "size": "Universal",
+      "frameWidthMm": 0,
+      "lensWidthMm": 14,
+      "bridgeWidthMm": 0,
+      "templeLengthMm": 0,
+      "weightGrams": 1,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Square",
+        "Heart",
+        "Diamond",
+        "Oblong"
+      ],
+      "lensCompatibility": [
+        "Prescription Lenses",
+        "UV Protection"
+      ],
+      "colors": [
+        {
+          "name": "Clear Tint",
+          "hex": "#DBEAFE",
+          "stock": 150
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_computer_clear_1798710654126.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_clear_1798710654126.jpg",
+      "collections": [
+        "Best Sellers",
+        "Contact Lenses"
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "tryOnSupported": false,
+      "warrantyMonths": 6,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-114",
+      "slug": "velvet-monthly-hazel-color-lenses",
+      "name": "Velvet Monthly Colored (Honey Hazel)",
+      "brand": "ClearSight Bio",
+      "category": "contact-lenses",
+      "subCategory": "Colored Lenses",
+      "gender": "Unisex",
+      "description": "Three-tone natural pigment monthly contact lenses available in zero-power and prescription strengths for breathable everyday luminosity.",
+      "price": 1290,
+      "originalPrice": 1790,
+      "discountPercent": 28,
+      "rating": 4.6,
+      "reviewCount": 142,
+      "soldCount": 530,
+      "stock": 80,
+      "sku": "RO-CS-114",
+      "frameShape": "N/A",
+      "frameMaterial": "Hydrogel",
+      "rimType": "Contact Lens",
+      "size": "Universal",
+      "frameWidthMm": 0,
+      "lensWidthMm": 14,
+      "bridgeWidthMm": 0,
+      "templeLengthMm": 0,
+      "weightGrams": 1,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Square",
+        "Heart",
+        "Diamond",
+        "Oblong"
+      ],
+      "lensCompatibility": [
+        "Prescription Lenses",
+        "Zero Power"
+      ],
+      "colors": [
+        {
+          "name": "Honey Hazel",
+          "hex": "#A47551",
+          "stock": 40
+        },
+        {
+          "name": "Misty Grey",
+          "hex": "#71717A",
+          "stock": 25
+        },
+        {
+          "name": "Deep Emerald",
+          "hex": "#2D6A4F",
+          "stock": 15
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_titanium_round_1798710654693.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_titanium_round_1798710654693.jpg",
+      "collections": [
+        "Trending Now",
+        "Budget Collection"
+      ],
+      "featured": false,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "tryOnSupported": false,
+      "warrantyMonths": 6,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-115",
+      "slug": "juniors-flex-cloud-kids",
+      "name": "Junior Cloud Bio-Flex",
+      "brand": "Royal Atelier",
+      "category": "kids-eyewear",
+      "subCategory": "Kids Round",
+      "gender": "Kids",
+      "description": "180-degree bendable memory TR-90 frames crafted specifically for active children ages 6–12 with soft grip ear hooks and shatterproof polycarbonate lenses.",
+      "price": 1490,
+      "originalPrice": 2290,
+      "discountPercent": 35,
+      "rating": 4.9,
+      "reviewCount": 91,
+      "soldCount": 340,
+      "stock": 42,
+      "sku": "RO-KD-115",
+      "frameShape": "Round",
+      "frameMaterial": "TR-90 Bio-Flex",
+      "rimType": "Full Rim",
+      "size": "Small",
+      "frameWidthMm": 124,
+      "lensWidthMm": 45,
+      "bridgeWidthMm": 16,
+      "templeLengthMm": 128,
+      "weightGrams": 10,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Square"
+      ],
+      "lensCompatibility": [
+        "Single Vision",
+        "Blue Light Protection",
+        "Zero Power"
+      ],
+      "colors": [
+        {
+          "name": "Slate Mist",
+          "hex": "#64748B",
+          "stock": 22
+        },
+        {
+          "name": "Warm Cocoa",
+          "hex": "#785A46",
+          "stock": 20
+        }
+      ],
+      "images": [
+        "/src/assets/images/product_computer_clear_1798710654126.jpg",
+        "/src/assets/images/product_titanium_round_1798710654693.jpg"
+      ],
+      "primaryImage": "/src/assets/images/product_computer_clear_1798710654126.jpg",
+      "collections": [
+        "Budget Collection",
+        "Kids Eyewear"
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "tryOnSupported": true,
+      "warrantyMonths": 18,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    },
+    {
+      "id": "ro-116",
+      "slug": "atelier-leather-travel-case",
+      "name": "Atelier Valet Case & Care Kit",
+      "brand": "Royal Atelier",
+      "category": "accessories",
+      "subCategory": "Cases & Care",
+      "gender": "Unisex",
+      "description": "Full-grain vegan pebbled leather hard-shell case lined in microfiber suede with streak-free optical mist spray and two woven polishing cloths.",
+      "price": 1290,
+      "originalPrice": 1890,
+      "discountPercent": 32,
+      "rating": 4.9,
+      "reviewCount": 112,
+      "soldCount": 480,
+      "stock": 75,
+      "sku": "RO-AC-116",
+      "frameShape": "N/A",
+      "frameMaterial": "Vegan Leather & Suede",
+      "rimType": "Accessory",
+      "size": "Universal",
+      "frameWidthMm": 165,
+      "lensWidthMm": 0,
+      "bridgeWidthMm": 0,
+      "templeLengthMm": 0,
+      "weightGrams": 140,
+      "suitableFaceShapes": [
+        "Round",
+        "Oval",
+        "Square",
+        "Heart",
+        "Diamond",
+        "Oblong"
+      ],
+      "lensCompatibility": [
+        "Universal Care"
+      ],
+      "colors": [
+        {
+          "name": "Espresso Noir",
+          "hex": "#27201C",
+          "stock": 45
+        },
+        {
+          "name": "Warm Taupe",
+          "hex": "#A89F91",
+          "stock": 30
+        }
+      ],
+      "images": [
+        "/src/assets/images/hero_royal_eyeglasses_1798710653439.jpg"
+      ],
+      "primaryImage": "/src/assets/images/hero_royal_eyeglasses_1798710653439.jpg",
+      "collections": [
+        "Accessories",
+        "Best Sellers"
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "tryOnSupported": false,
+      "warrantyMonths": 12,
+      "createdAt": "2026-12-31T09:58:37.327Z",
+      "updatedAt": "2026-12-31T09:58:37.327Z"
+    }
+  ],
+  "lensPackages": [
+    {
+      "id": "lp-frame-only",
+      "name": "Frame Only",
+      "category": "frame-only",
+      "description": "Hand-fitted non-prescription demo lenses, ideal if you wish to fit custom lenses locally.",
+      "price": 0,
+      "coatings": [
+        "Demo Lens"
+      ],
+      "recommendedFor": "Style or local fitting"
+    },
+    {
+      "id": "lp-zero-bluelight",
+      "name": "Screen Guard Blue-Light (Zero Power)",
+      "category": "zero-power",
+      "description": "Blocks harmful high-energy blue light from monitors and smartphones with anti-reflective clarity.",
+      "price": 600,
+      "coatings": [
+        "Blue-Cut",
+        "Anti-Glare",
+        "UV400",
+        "Scratch-Resistant"
+      ],
+      "recommendedFor": "Daily digital work"
+    },
+    {
+      "id": "lp-sv-standard",
+      "name": "Single Vision 1.56 Anti-Glare",
+      "category": "single-vision",
+      "description": "Crisp single-distance or reading correction with hydrophobic anti-reflective finish.",
+      "price": 900,
+      "coatings": [
+        "Anti-Glare",
+        "Hydrophobic",
+        "UV400"
+      ],
+      "recommendedFor": "Mild prescriptions (±2.50)"
+    },
+    {
+      "id": "lp-sv-blue-ultra",
+      "name": "Single Vision 1.67 Thin Blue-Cut",
+      "category": "single-vision",
+      "description": "Featherweight high-index lenses that eliminate edge thickness and filter screen glare.",
+      "price": 2200,
+      "coatings": [
+        "High-Index Thin",
+        "Blue-Cut",
+        "Anti-Glare",
+        "Smudge-Resistant"
+      ],
+      "recommendedFor": "Moderate to strong power"
+    },
+    {
+      "id": "lp-sv-photochromic",
+      "name": "Adaptive Photochromic Transition",
+      "category": "single-vision",
+      "description": "Crystal clear indoors, seamlessly darkens to smoke grey in bright sunlight within seconds.",
+      "price": 3100,
+      "coatings": [
+        "UV400 Adaptive",
+        "Anti-Glare",
+        "Blue-Cut"
+      ],
+      "recommendedFor": "Indoor-outdoor wearers"
+    },
+    {
+      "id": "lp-bifocal",
+      "name": "Bifocal Dual-Focus Classic",
+      "category": "bifocal",
+      "description": "Combined distance and near-reading segments with scratch-resistant optical coating.",
+      "price": 2400,
+      "coatings": [
+        "Anti-Glare",
+        "Scratch-Resistant",
+        "UV400"
+      ],
+      "recommendedFor": "Distance + reading needs"
+    },
+    {
+      "id": "lp-progressive",
+      "name": "Digital Freeform Progressive",
+      "category": "progressive",
+      "description": "Seamless line-free corridor across far, intermediate, and near zones with wide peripheral view.",
+      "price": 4500,
+      "coatings": [
+        "Freeform HD",
+        "Anti-Glare",
+        "Blue-Cut",
+        "Hydrophobic"
+      ],
+      "recommendedFor": "All-day multifocal comfort"
+    },
+    {
+      "id": "lp-polarized-sun",
+      "name": "Polarized UV400 Prescription Sun",
+      "category": "sun-lens",
+      "description": "Custom tinted polarized prescription lenses cutting harsh road and water glare.",
+      "price": 2800,
+      "coatings": [
+        "Polarized",
+        "UV400",
+        "Anti-Reflective Back"
+      ],
+      "recommendedFor": "Driving & bright sun"
+    }
+  ],
+  "carts": {},
+  "prescriptions": [],
+  "orders": [],
+  "reviews": [
+    {
+      "id": "rv-1",
+      "productId": "ro-101",
+      "userId": "seed-u1",
+      "userName": "Ananya Deshmukh",
+      "rating": 5,
+      "title": "Substantial hinge quality and balanced weight",
+      "comment": "The Kensington sits securely all day without leaving marks on the nose bridge. My 1.67 thin blue-cut lenses arrived aligned to my prescription.",
+      "verifiedPurchase": true,
+      "helpfulCount": 14,
+      "helpfulBy": [],
+      "status": "approved",
+      "createdAt": "2026-11-12T10:15:00.000Z"
+    },
+    {
+      "id": "rv-2",
+      "productId": "ro-102",
+      "userId": "seed-u2",
+      "userName": "Rohan Kulkarni",
+      "rating": 5,
+      "title": "Hardly notice I am wearing glasses",
+      "comment": "At 11 grams these Kyoto titanium frames outperform frames twice their price. Brushed champagne finish feels understated and refined.",
+      "verifiedPurchase": true,
+      "helpfulCount": 9,
+      "helpfulBy": [],
+      "status": "approved",
+      "createdAt": "2026-11-28T14:40:00.000Z"
+    },
+    {
+      "id": "rv-3",
+      "productId": "ro-103",
+      "userId": "seed-u3",
+      "userName": "Meera Nair",
+      "rating": 5,
+      "title": "True polarized clarity in afternoon sun",
+      "comment": "Tried these in Virtual Try-On first and the shape matched beautifully. Warm amber tone looks gorgeous in natural light.",
+      "verifiedPurchase": true,
+      "helpfulCount": 11,
+      "helpfulBy": [],
+      "status": "approved",
+      "createdAt": "2026-12-03T09:20:00.000Z"
+    },
+    {
+      "id": "rv-4",
+      "productId": "ro-104",
+      "userId": "seed-u4",
+      "userName": "Siddharth Rao",
+      "rating": 5,
+      "title": "Immediate relief on long coding days",
+      "comment": "Switched from standard lenses to Clarity Smoke zero-power blue-cut. Zero yellow distortion and crisp anti-glare coating on video calls.",
+      "verifiedPurchase": true,
+      "helpfulCount": 16,
+      "helpfulBy": [],
+      "status": "approved",
+      "createdAt": "2026-12-10T18:05:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cp-royal10",
+      "code": "ROYAL10",
+      "title": "10% Welcome Privilege",
+      "description": "Enjoy 10% off your eyewear order above ₹1,500.",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 1500,
+      "maxDiscount": 1500,
+      "active": true,
+      "expiresAt": "2027-12-31T23:59:59.000Z",
+      "usageCount": 42
+    },
+    {
+      "id": "cp-first500",
+      "code": "FIRST500",
+      "title": "Flat ₹500 Off",
+      "description": "Flat ₹500 savings on orders above ₹2,990.",
+      "type": "flat",
+      "value": 500,
+      "minOrder": 2990,
+      "active": true,
+      "expiresAt": "2027-12-31T23:59:59.000Z",
+      "usageCount": 28
+    },
+    {
+      "id": "cp-student15",
+      "code": "STUDENT15",
+      "title": "Student Blue-Light Offer",
+      "description": "15% off eyeglasses & computer glasses above ₹1,400.",
+      "type": "percent",
+      "value": 15,
+      "minOrder": 1400,
+      "maxDiscount": 1200,
+      "active": true,
+      "expiresAt": "2027-12-31T23:59:59.000Z",
+      "usageCount": 19
+    },
+    {
+      "id": "cp-bogo50",
+      "code": "ROYALDUO",
+      "title": "Pair Advantage 20% Off",
+      "description": "Save 20% when ordering two or more frames (min ₹5,000).",
+      "type": "percent",
+      "value": 20,
+      "minOrder": 5000,
+      "maxDiscount": 3000,
+      "active": true,
+      "expiresAt": "2027-12-31T23:59:59.000Z",
+      "usageCount": 11
+    }
+  ],
+  "stores": [
+    {
+      "id": "st-mum",
+      "name": "Royal Optical Flagship — Kala Ghoda",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "address": "14 Rope Walk Lane, Fort, Kala Ghoda, Mumbai",
+      "pincode": "400001",
+      "phone": "+91 22 4890 1120",
+      "hours": "10:30 AM – 8:30 PM Daily",
+      "services": [
+        "Comprehensive Eye Test",
+        "Contact Lens Fitting",
+        "Frame Styling Consultation"
+      ],
+      "lat": 18.9281,
+      "lng": 72.8321
+    },
+    {
+      "id": "st-del",
+      "name": "Royal Optical Atelier — Khan Market",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "address": "Shop 42, Middle Lane, Khan Market, New Delhi",
+      "pincode": "110003",
+      "phone": "+91 11 4520 8840",
+      "hours": "10:30 AM – 9:00 PM Daily",
+      "services": [
+        "Comprehensive Eye Test",
+        "Frame Styling Consultation"
+      ],
+      "lat": 28.6001,
+      "lng": 77.227
+    },
+    {
+      "id": "st-blr",
+      "name": "Royal Optical Studio — Indiranagar",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "address": "718, 12th Main Road, HAL 2nd Stage, Indiranagar",
+      "pincode": "560038",
+      "phone": "+91 80 4128 3310",
+      "hours": "10:00 AM – 8:30 PM Daily",
+      "services": [
+        "Comprehensive Eye Test",
+        "Contact Lens Fitting",
+        "Frame Styling Consultation"
+      ],
+      "lat": 12.9719,
+      "lng": 77.6412
+    },
+    {
+      "id": "st-hyd",
+      "name": "Royal Optical Gallery — Jubilee Hills",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "address": "Plot 845, Road No. 36, Jubilee Hills, Hyderabad",
+      "pincode": "500033",
+      "phone": "+91 40 2355 9012",
+      "hours": "10:30 AM – 8:30 PM Daily",
+      "services": [
+        "Comprehensive Eye Test",
+        "Contact Lens Fitting"
+      ],
+      "lat": 17.4326,
+      "lng": 78.4071
+    },
+    {
+      "id": "st-pun",
+      "name": "Royal Optical Lounge — Koregaon Park",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "address": "Lane 6, North Main Road, Koregaon Park, Pune",
+      "pincode": "411001",
+      "phone": "+91 20 6721 4409",
+      "hours": "11:00 AM – 8:30 PM Daily",
+      "services": [
+        "Comprehensive Eye Test",
+        "Frame Styling Consultation"
+      ],
+      "lat": 18.5362,
+      "lng": 73.8939
+    },
+    {
+      "id": "st-jai",
+      "name": "Royal Optical Boutique — C-Scheme",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "address": "28 Prithviraj Road, C-Scheme, Jaipur",
+      "pincode": "302001",
+      "phone": "+91 141 402 7781",
+      "hours": "10:30 AM – 8:00 PM Daily",
+      "services": [
+        "Comprehensive Eye Test",
+        "Contact Lens Fitting",
+        "Frame Styling Consultation"
+      ],
+      "lat": 26.9056,
+      "lng": 75.8021
+    }
+  ],
+  "appointments": [],
+  "supportTickets": [],
+  "newsletter": [],
+  "banners": [
+    {
+      "id": "bn-1",
+      "title": "Precision crafted for every perspective.",
+      "subtitle": "Hand-finished Italian acetate and Japanese beta-titanium eyewear, tailored to your prescription and face geometry.",
+      "ctaLabel": "Shop Eyeglasses",
+      "targetFilter": "eyeglasses",
+      "image": "/src/assets/images/hero_royal_eyeglasses_1798710653439.jpg",
+      "theme": "light",
+      "active": true
+    },
+    {
+      "id": "bn-2",
+      "title": "Architectural shade, zero glare.",
+      "subtitle": "Aerospace titanium aviators and sculpted tortoiseshell cat-eyes engineered with category-3 polarized UV400 optics.",
+      "ctaLabel": "Explore Sunglasses",
+      "targetFilter": "sunglasses",
+      "image": "/src/assets/images/hero_royal_sunglasses_1798710654724.jpg",
+      "theme": "dark",
+      "active": true
+    }
+  ],
+  "giftCards": [
+    {
+      "id": "gc-sample",
+      "code": "ROYAL-GIFT-2500",
+      "amount": 2500,
+      "balance": 2500,
+      "recipientEmail": "recipient@example.com",
+      "recipientName": "Valued Guest",
+      "senderName": "Royal Optical Atelier",
+      "message": "Compliments of Royal Optical.",
+      "createdAt": "2026-12-31T09:58:37.327Z"
+    }
+  ],
+  "notifications": [],
+  "flashSales": [
+    {
+      "id": "fs-seasonal",
+      "title": "Seasonal Atelier Edit",
+      "description": "Curated titanium and blue-light essentials with up to 40% privilege savings.",
+      "discountPercent": 40,
+      "productIds": [
+        "ro-101",
+        "ro-102",
+        "ro-104",
+        "ro-105"
+      ],
+      "endsAt": "2027-01-31T23:59:59.000Z",
+      "active": true
+    }
+  ],
+  "passwordResets": [],
+  "activityLogs": [
+    {
+      "id": "act-mybej9vu-nrgxj6",
+      "timestamp": "2026-12-31T10:09:11.370Z",
+      "userId": "adm-mybej1rw-pjacpv",
+      "userName": "Royal Optical Admin",
+      "userEmail": "admin@royaloptical.com",
+      "role": "admin",
+      "action": "LOGOUT",
+      "category": "auth",
+      "details": "Signed out from admin account. Session duration: 0m 1s.",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "act-mybej9uy-urnphn",
+      "timestamp": "2026-12-31T10:09:11.338Z",
+      "userId": "adm-mybej1rw-pjacpv",
+      "userName": "Royal Optical Admin",
+      "userEmail": "admin@royaloptical.com",
+      "role": "admin",
+      "action": "LOGIN",
+      "category": "auth",
+      "details": "Signed in as admin (node).",
+      "ip": "127.0.0.1"
+    },
+    {
+      "id": "act-mybej1rw-eap46x",
+      "timestamp": "2026-12-31T10:09:00.860Z",
+      "userId": "adm-mybej1rw-pjacpv",
+      "userName": "Royal Optical Admin",
+      "userEmail": "admin@royaloptical.com",
+      "role": "admin",
+      "action": "ADMIN_INITIALIZED",
+      "category": "auth",
+      "details": "Administrator account provisioned with hashed password."
+    }
+  ],
+  "authSessions": [
+    {
+      "id": "ses-mybej9uy-54ghxz",
+      "userId": "adm-mybej1rw-pjacpv",
+      "userName": "Royal Optical Admin",
+      "userEmail": "admin@royaloptical.com",
+      "role": "admin",
+      "loginAt": "2026-12-31T10:09:11.338Z",
+      "ip": "127.0.0.1",
+      "userAgent": "node",
+      "status": "Logged Out",
+      "logoutAt": "2026-12-31T10:09:11.370Z",
+      "durationSeconds": 1
+    }
+  ]
+}
